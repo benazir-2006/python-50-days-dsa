@@ -1,1 +1,11 @@
+========================================
+            STUDENT BIO-DATA            
+========================================
+Name       : benazir
+Age        : 20
+College    : npsbcet
+Department : aids
+City       : chennai
+Key Skill  : python
+========================================
 

@@ -5,5 +5,5 @@ A structured repository for daily Python practice, Data Structures & Algorithms,
 ## Folder Structure
 - `projects/` — Mini-projects 
 - `python/` — Daily Python tasks 
-- `dsa/` — Daily DSA notes and practice
-- `leetcode/` — Daily LeetCode solutions 
+- `dsa/` — DSA notes and practice
+- `leetcode/` — LeetCode solutions 

@@ -9,5 +9,5 @@ A simple command-line Python game where the player guesses a secret random numbe
 
 ## How to Run
 ```bash
-python main.py
+python p3_number_guessing_game.py
 

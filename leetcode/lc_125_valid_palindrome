@@ -1,7 +1,6 @@
 class Solution(object):
     def isPalindrome(self, s):
         s = ''.join(char.lower() for char in s if char.isalnum())
-
         left = 0
         right = len(s) - 1
         while left < right:

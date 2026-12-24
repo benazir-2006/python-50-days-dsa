@@ -20,7 +20,7 @@
 - **Hashing:** Mapping keys to slots via a hash function for average $O(1)$ lookups (`dict`, `set`).
 - **Space Complexity:** Extra memory allocated beyond the input (in-place = $O(1)$, copied slices = $O(k)$ or $O(n)$).
 
-## Practice Summary (`p1_complexity_checks.py`)
+## Practice Summary 
 1. **Nested Loops (`i`, `j = i + 1`):** Time $O(n^2)$, Space $O(1)$
 2. **Binary Search:** Time $O(\log n)$, Space $O(1)$
 3. **Dictionary Lookup:** Time $O(1)$ average, Space $O(1)$

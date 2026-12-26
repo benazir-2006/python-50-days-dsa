@@ -1,1 +1,13 @@
+# P9 Bank Account System (v2)
+
+## Features
+- Encapsulated `__pin` and `__balance` with validation guards
+- PIN verification and PIN change (`verify_pin`, `change_pin`)
+- Deposit, withdraw, and balance check protected by PIN
+- Transaction history log (`history`, `show_history`)
+- Interactive CLI menu using `input()`
+
+## Run
+```bash
+python p9v2_bank_account_system.py
 

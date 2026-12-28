@@ -7,5 +7,5 @@
 
 ## Practice & Project
 - **Practice:** `Person` → `Student` display merge, `Vehicle` → `Car` / `Bike` hierarchy, and `Employee` → `Manager` bonus calculation
-- **Project:** P10 Employee Payroll System (plus LeetCode #706 Design HashMap)
+- **Project:** P10 Employee Payroll System 
 

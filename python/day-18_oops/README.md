@@ -1,4 +1,4 @@
-# Day 18 (Dec 30): DSA Arrays
+# Day 18 : DSA Arrays
 
 ## Topics Learned
 * Array traversal, rotate array, move zeroes, and in-place operations (`O(n)` time, `O(1)` space)

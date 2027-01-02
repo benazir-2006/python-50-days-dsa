@@ -10,5 +10,4 @@
 
 ## Practice
 
-- Practice: Python IDLE implementations covering pair sum checks, in-place swaps, `nums[:slow]` slicing, back-to-front square filling, LC #167, LC #11, and LC #344
-
+- Practice: Python IDLE implementations covering pair sum checks, in-place swaps, `nums[:slow]` slicing, back-to-front square filling
